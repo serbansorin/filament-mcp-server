@@ -83,12 +83,27 @@ Add the following to your Claude Desktop configuration file:
   "mcpServers": {
     "filament": {
       "command": "node",
-      "args": ["/Users/sorinserban/filament-mcp-server/dist/index.js"],
+      "args": ["/absolute/path/to/filament-mcp-server/dist/index.js"],
       "env": {}
     }
   }
 }
 ```
+
+or
+
+(I prefer npx)
+
+```json
+{
+  "mcpServers": {
+    "filament": {
+      "command": "npx",
+      "args": ["/absolute/path/to/filament-mcp-server"],
+      "env": {}
+    }
+  }
+}
 
 Replace `/absolute/path/to/filament-mcp-server` with the actual path to this project.
 
