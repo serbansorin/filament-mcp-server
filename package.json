@@ -7,11 +7,13 @@
     "filament-mcp-server": "./dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && chmod +x dist/index.js",
     "start": "node dist/index.js",
     "dev": "tsc --watch",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "rebuild": "rm -rf dist && npm run build",
+    "remake": "rm -rf node_modules && npm install && npm run rebuild"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
